@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #2e8b57;
+    /* Full green background */
+    color: white;
+}
+
+h1 {
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 50px;
+    color: #ffffff;
+    margin: 20px 0;
+}
+
+#game-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 20px;
+    gap: 30px;
+}
+
+#play-area {
+    background: #228B22;
+    /* Darker green box */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    width: 350px;
+}
+
+#scoreboard {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid black;
+    color: black;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+table {
+    border-collapse: collapse;
+    width: 250px;
+}
+
+td,
+th {
+    border: 1px solid black;
+    padding: 6px;
+    text-align: center;
+}
+
+.dice {
+    display: inline-block;
+    width: 55px;
+    height: 55px;
+    margin: 5px;
+    border: 2px solid black;
+    background: white;
+    font-size: 22px;
+    line-height: 55px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: white;
+    color: #228B22;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ddd;
+}

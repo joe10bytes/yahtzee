@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Yahtzee Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>YAHTZEE</h1>
+
+    <div id="game-container">
+        <!-- Play Area -->
+        <div id="play-area">
+            <h2>Your Turn</h2>
+            <div id="dice-container">
+                <div class="dice" id="dice1">-</div>
+                <div class="dice" id="dice2">-</div>
+                <div class="dice" id="dice3">-</div>
+                <div class="dice" id="dice4">-</div>
+                <div class="dice" id="dice5">-</div>
+            </div>
+            <br>
+            <button id="roll-btn">Roll Dice</button>
+            <p id="rolls-left">Rolls left: 3</p>
+            <p id="hold-info">(Click dice to hold/unhold)</p>
+        </div>
+
+        <!-- Scoreboard -->
+        <div id="scoreboard">
+            <table id="score-table">
+                <tr>
+                    <th>Category</th>
+                    <th>You</th>
+                </tr>
+                <tr><td>Ones</td><td data-cat="Ones" class="score-cell"></td></tr>
+                <tr><td>Twos</td><td data-cat="Twos" class="score-cell"></td></tr>
+                <tr><td>Threes</td><td data-cat="Threes" class="score-cell"></td></tr>
+                <tr><td>Fours</td><td data-cat="Fours" class="score-cell"></td></tr>
+                <tr><td>Fives</td><td data-cat="Fives" class="score-cell"></td></tr>
+                <tr><td>Sixes</td><td data-cat="Sixes" class="score-cell"></td></tr>
+                <tr><td><strong>Sum</strong></td><td id="you-sum"></td></tr>
+                <tr><td><strong>Bonus</strong></td><td id="you-bonus"></td></tr>
+                <tr><td>Three of a Kind</td><td data-cat="Three of a Kind" class="score-cell"></td></tr>
+                <tr><td>Four of a Kind</td><td data-cat="Four of a Kind" class="score-cell"></td></tr>
+                <tr><td>Full House</td><td data-cat="Full House" class="score-cell"></td></tr>
+                <tr><td>Small Straight</td><td data-cat="Small Straight" class="score-cell"></td></tr>
+                <tr><td>Large Straight</td><td data-cat="Large Straight" class="score-cell"></td></tr>
+                <tr><td>Chance</td><td data-cat="Chance" class="score-cell"></td></tr>
+                <tr><td>YAHTZEE</td><td data-cat="Yahtzee" class="score-cell"></td></tr>
+                <tr><th>Total Score</th><td id="you-total"></td></tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
